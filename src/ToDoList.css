@@ -1,0 +1,55 @@
+.todo-container {
+  width: 350px;
+  margin: 60px auto;
+  background-color: #f8f8f8;
+  padding: 20px;
+  border-radius: 15px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  text-align: center;
+  font-family: Arial, sans-serif;
+}
+
+h2 {
+  color: #333;
+  margin-bottom: 15px;
+}
+
+.input-section {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+}
+
+.input-section input {
+  width: 70%;
+  padding: 8px;
+  border-radius: 8px;
+  border: 1px solid #ccc;
+}
+
+.input-section button {
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  padding: 8px 14px;
+  border-radius: 8px;
+  cursor: pointer;
+}
+
+.input-section button:hover {
+  background-color: #45a049;
+}
+
+.task-list {
+  list-style-type: none;
+  margin-top: 20px;
+  padding: 0;
+}
+
+.task-list li {
+  background-color: blue;
+  padding: 10px;
+  margin-bottom: 8px;
+  border-radius: 8px;
+  box-shadow: 0 1px 3px rgba(0,0,0,0.1);
+}
